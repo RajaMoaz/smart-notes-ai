@@ -88,4 +88,5 @@ def delete_from_brain(filename):
         collection.delete(where={"source": filename})
     except Exception as e:
         print(f"Error: {e}")
+
         
